@@ -1,0 +1,17 @@
+# Common
+node_modules/
+.env
+.env.local
+logs/
+*.log
+.DS_Store
+
+# Client
+client/node_modules/
+client/dist/
+client/dist-ssr/
+client/.vite/
+
+# Server
+server/node_modules/
+server/.env
